@@ -88,12 +88,14 @@ public class BinaryTreeZigZagLevel {
                 }
 
             else {
+                //Now have to remove  from the last
 
                 TreeNode current = queue.pollLast();
                 assert current != null;
                 currentList.add(current.val);
 
                 if (current.right != null) {
+                    //Since removing from the last instead of adding at last add in first
                     queue.offerFirst(current.right);
                 }
                 if (current.left != null) {
